@@ -1,3 +1,3 @@
 Welcome to the zspin wiki!
 
-<French wiki here>
+[home_french](Wiki en francais ici)
