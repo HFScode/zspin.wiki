@@ -1,3 +1,3 @@
-### [Wiki en francais ici](Accueil)
+### [First Launch](First Launch (eng))
 ### [English Wiki](English version)
 ### [Help for development](Development)
