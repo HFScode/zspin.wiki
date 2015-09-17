@@ -54,7 +54,7 @@ By selecting _Capcom_, we open the _Capcom.xml_ database
 </menu>
 ```
 
-Then finally, by selecting _Capcom Play System 3_, we open the _Capcom Play System 3.xml_ database 
+Then finally, by selecting _Capcom Play System_, we open the _Capcom Play System.xml_ database 
 
 
 ----------
