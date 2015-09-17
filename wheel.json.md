@@ -3,7 +3,7 @@ La position des wheels est définie par un fichier nommé wheel.json placé dans
 Il se présente sous cette forme:
 
 
-'''> {   "transitionTime": 170,   "selectPosition": 14,   "hide": false,  
+> {   "transitionTime": 170,   "selectPosition": 14,   "hide": false,  
 > "hideStart": 1500,   "hideDuration": 1500,   "points": [
 >     {"x":-25, "y":80, "angle":-70, "scale":1, "index":1},
 >     {"x":-20, "y":80, "angle":-70, "scale":1, "index":2},
@@ -27,7 +27,7 @@ Il se présente sous cette forme:
 >     {"x":100, "y":80, "angle":-70, "scale":1, "index":10},
 >     {"x":105, "y":80, "angle":-70, "scale":1, "index":9},
 >     {"x":110, "y":80, "angle":-70, "scale":1, "index":8},
->     {"x":115, "y":80, "angle":-70, "scale":1, "index":7}   ] }'''
+>     {"x":115, "y":80, "angle":-70, "scale":1, "index":7}   ] }
 
 
 Vous pouvez donc agir sur: 
