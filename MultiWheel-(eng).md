@@ -38,7 +38,7 @@ By selecting _Arcade_, we open the _Arcade.xml_ database
 ```
 
 
-En sélectionnant [i]Capcom[/i] nous ouvrons le database [i]Capcom.xml[/i]
+By selecting _Capcom_, we open the _Capcom.xml_ database
 
 
 ----------
@@ -54,7 +54,7 @@ En sélectionnant [i]Capcom[/i] nous ouvrons le database [i]Capcom.xml[/i]
 </menu>
 ```
 
-Puis pour finir en sélectionnant [i]Capcom Play System[/i] nous ouvrons le database [i]Capcom Play System.xml[/i]
+Then finally, by selecting _Capcom Play System 3_, we open the _Capcom Play System 3.xml_ database 
 
 
 ----------
@@ -107,6 +107,6 @@ Puis pour finir en sélectionnant [i]Capcom Play System[/i] nous ouvrons le data
 ```
 
 
-Le seul impératif est de créer un dossier [i]Media[/i] au nom de votre .xml et contenant les médias nécessaires à l'affichage du menu comme suit:
+The only requirement is to create a _Media_ folder on behalf of your .xml containing the media needed to display the menu as follows:
 
 ![](http://img11.hostingpics.net/pics/650754multi.png)
