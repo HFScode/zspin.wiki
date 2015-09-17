@@ -5,7 +5,6 @@ Le seul impératif reste que le menu initial soit nommé *Main Menu.xml*.
 
 **Exemple:** 
 
-`
 
 
 ----------
@@ -13,12 +12,14 @@ Le seul impératif reste que le menu initial soit nommé *Main Menu.xml*.
 
 > Main Menu.xml
 
-`<menu>
+```xml
+<menu>
   <game name="Arcade"/>
   <game name="Consoles"/>
   <game name="Consoles Portables"/>
   <game name="Ordinateurs"/>
-</menu>`
+</menu>
+```
 
 En sélectionnant *Arcade* nous ouvrons le database *Arcade.xml*
 
@@ -28,11 +29,13 @@ En sélectionnant *Arcade* nous ouvrons le database *Arcade.xml*
 
 > Arcade.xml
 
-`<menu>
+```xml
+<menu>
   <game name="Capcom"/>
   <game name="Cave"/>
   <game name="SNK Neo Geo"/>
-</menu>`
+</menu>
+```
 
 
 En sélectionnant [i]Capcom[/i] nous ouvrons le database [i]Capcom.xml[/i]
@@ -43,11 +46,13 @@ En sélectionnant [i]Capcom[/i] nous ouvrons le database [i]Capcom.xml[/i]
 
 > Capcom.xml[
 
-`<menu>
+```xml
+<menu>
   <game name="Capcom Play System"/>
   <game name="Capcom Play System 2"/>
   <game name="Capcom Play System 3"/>
-</menu>`
+</menu>
+```
 
 Puis pour finir en sélectionnant [i]Capcom Play System[/i] nous ouvrons le database [i]Capcom Play System.xml[/i]
 
@@ -57,7 +62,8 @@ Puis pour finir en sélectionnant [i]Capcom Play System[/i] nous ouvrons le data
 
 > Capcom Play System.xml
 
-`<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <menu>
 	<header>
 		<listname>Capcom Play System</listname>
@@ -97,7 +103,8 @@ Puis pour finir en sélectionnant [i]Capcom Play System[/i] nous ouvrons le data
 		<synopsis>Cadillacs & Dinosaurs  met en scène un monde étrange où le futur et le passé ne font qu'un : le jeu se situe en 2513, et les hommes vivent en harmonie avec les dinosaures.</synopsis>
 		<enabled>yes</enabled>
 </game>....
-</menu>`
+</menu>
+```
 
 
 Le seul impératif est de créer un dossier [i]Media[/i] au nom de votre .xml et contenant les médias nécessaires à l'affichage du menu comme suit:
