@@ -19,7 +19,8 @@ else
 fi
 ```
 
-Configure to your needs and save as `launcher.sh`. Don't forget to `chmod +x launcher.sh`.
+Configure to your needs and save as `launcher.sh`.    
+Don't forget to `chmod +x launcher.sh`.
 
 For zspin config, use these values:
 
