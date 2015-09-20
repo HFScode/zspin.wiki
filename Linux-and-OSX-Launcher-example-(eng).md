@@ -26,4 +26,4 @@ For zspin config, use these values:
 | Parameter       | value                                                |
 | --------------- | ---------------------------------------------------- |
 | Launcher binary | `/bin/bash` (you can type it directly in the field)  |
-| Launcher Params | `/directory/containing/launcher.sh {system} {rom}`   |
+| Launcher params | `/directory/containing/launcher.sh {system} {rom}`   |
