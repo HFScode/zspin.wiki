@@ -16,6 +16,7 @@ elif [ "$1" == "genesis" ]; then
 
 # elif
 #   etc...
+
 else
   echo "system not supported ($1) (game: $2)";
 fi
