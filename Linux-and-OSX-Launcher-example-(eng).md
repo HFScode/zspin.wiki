@@ -23,7 +23,7 @@ Configure to your needs and save as `launcher.sh`. Don't forget to `chmod +x lau
 
 For zspin config, use these values:
 
-Parameter       | value
--------------------------------------
-Launcher binary | `/bin/bash` (you can type it directly in the field)
-Launcher Params | `/directory/containing/launcher.sh {system} {rom}`
+|Parameter       | value
+|-------------------------------------
+|Launcher binary | `/bin/bash` (you can type it directly in the field)
+|Launcher Params | `/directory/containing/launcher.sh {system} {rom}`
