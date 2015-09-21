@@ -5,34 +5,22 @@ It looks like this :
 > wheel.json  
 
 
-```xml
-
- {   "transitionTime": 170,   "selectPosition": 14,   "hide": false,  
- "hideStart": 1500,   "hideDuration": 1500,   "points": [
-     {"x":-25, "y":80, "angle":-70, "scale":1, "index":1},
-     {"x":-20, "y":80, "angle":-70, "scale":1, "index":2},
-     {"x":-15, "y":80, "angle":-70, "scale":1, "index":3},
-     {"x":-10, "y":80, "angle":-70, "scale":1, "index":4},
-     {"x":-5, "y":80, "angle":-70, "scale":1, "index":5},
-     {"x":0, "y":80, "angle":-70, "scale":1, "index":6},
-     {"x":5, "y":80, "angle":-70, "scale":1, "index":7},
-     {"x":10, "y":80, "angle":-70, "scale":1, "index":8},
-     {"x":15, "y":80, "angle":-70, "scale":1, "index":9},
-     {"x":20, "y":80, "angle":-70, "scale":1, "index":10},
-     {"x":25, "y":80, "angle":-70, "scale":1, "index":11},
-     {"x":30, "y":80, "angle":-70, "scale":1, "index":12},
-     {"x":35, "y":80, "angle":-70, "scale":1, "index":13},
-     {"x":40, "y":80, "angle":-70, "scale":1, "index":14},
-     {"x":60, "y":80, "angle":0, "scale":2.2, "index":15},
-     {"x":80, "y":80, "angle":-70, "scale":1, "index":14},
-     {"x":85, "y":80, "angle":-70, "scale":1, "index":13},
-     {"x":90, "y":80, "angle":-70, "scale":1, "index":12},
-     {"x":95, "y":80, "angle":-70, "scale":1, "index":11},
-     {"x":100, "y":80, "angle":-70, "scale":1, "index":10},
-     {"x":105, "y":80, "angle":-70, "scale":1, "index":9},
-     {"x":110, "y":80, "angle":-70, "scale":1, "index":8},
-     {"x":115, "y":80, "angle":-70, "scale":1, "index":7}   ] }
-
+```json
+{
+  "transitionTime": 400,
+  "selectPosition": 2,
+  "hide": false,
+  "hideStart": 1500,
+  "hideDuration": 1500,
+  "type": "horizontal",
+  "points": [
+    {"x":35, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":1},
+    {"x":40, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":2},
+    {"x":60, "y":80, "transform": "rotate(0deg)",   "scale":2, "index":3},
+    {"x":80, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":2},
+    {"x":85, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":1},
+  ]
+}
 ```
 
 You can validate your json file with [JSON Lint](http://jsonlint.com/).    
@@ -54,6 +42,7 @@ So you can act on :
 
  1. ***hideStart***: designates from how long the hide will begin.
  2. ***hideDuration***: refers to the period that the wheels disappear.
+ 3. ***type***: changes the navigation orientation of the wheel.
 
  
 
@@ -63,7 +52,7 @@ So you can act on :
 
  - *x*: location on the horizontal axis as a percentage.
  - *y*:  location on the vertical axis in percent.
- - *angle*: rotation of the element.
+ - *transform*: transformations for the element (see [CSS Transforms](http://www.w3schools.com/css/css3_3dtransforms.asp).
  - *scale*: zoom on the element.
  - *index*: numbering of the element. Warning selectPosition + 1
 
