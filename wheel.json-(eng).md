@@ -18,7 +18,7 @@ It looks like this :
     {"x":40, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":2},
     {"x":60, "y":80, "transform": "rotate(0deg)",   "scale":2, "index":3},
     {"x":80, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":2},
-    {"x":85, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":1},
+    {"x":85, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":1}
   ]
 }
 ```
