@@ -23,6 +23,7 @@ Il se présente sous cette forme:
 }
 ```
 
+Vous pouvez vous aider de [JSON Lint](http://jsonlint.com/) pour valider votre fichier.    
 
 Vous pouvez donc agir sur: 
 
