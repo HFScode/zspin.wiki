@@ -52,7 +52,7 @@ So you can act on :
 
  - *x*: location on the horizontal axis as a percentage.
  - *y*:  location on the vertical axis in percent.
- - *transform*: transformations for the element (see [CSS Transforms](http://www.w3schools.com/css/css3_3dtransforms.asp).
+ - *transform*: transformations for the element (see [CSS Transforms](http://www.w3schools.com/css/css3_3dtransforms.asp)).
  - *scale*: zoom on the element.
  - *index*: numbering of the element. Warning selectPosition + 1
 
