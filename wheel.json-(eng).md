@@ -42,7 +42,7 @@ So you can act on :
 
  1. ***hideStart***: designates from how long the hide will begin.
  2. ***hideDuration***: refers to the period that the wheels disappear.
- 3. ***type***: changes the navigation orientation of the wheel.
+ 3. ***type***: changes the navigation orientation of the wheel (can be `horizontal` or `vertical`).
 
  
 
