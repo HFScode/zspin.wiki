@@ -35,6 +35,7 @@ It looks like this :
 
 ```
 
+You can validate your json file with [JSON Lint](http://jsonlint.com/).    
 
 So you can act on :
 
