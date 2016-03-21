@@ -14,7 +14,7 @@ $> gulp watch # -d for debug
 $> gulp run
 
 # if you want to make a release
-$> gulp release -p [platform] # -d for debug
+$> gulp release -p [platform] # -d for debug, platform is [osx64, linux64, win64]
 ```
 
 ### Linux
