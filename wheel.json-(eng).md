@@ -14,11 +14,11 @@ It looks like this :
   "hideDuration": 1500,
   "type": "horizontal",
   "points": [
-    {"x":35, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":1},
-    {"x":40, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":2},
-    {"x":60, "y":80, "transform": "rotate(0deg)",   "scale":2, "index":3},
-    {"x":80, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":2},
-    {"x":85, "y":80, "transform": "rotate(-70deg)", "scale":1, "index":1}
+    {"x":35, "y":80, "rotation": 70, "scale":1, "zIndex":1},
+    {"x":40, "y":80, "rotation": -70, "scale":1, "zIndex":2},
+    {"x":60, "y":80, "rotation": 0,   "scale":2, "zIndex":3},
+    {"x":80, "y":80, "rotation": -70, "scale":1, "zIndex":2},
+    {"x":85, "y":80, "rotation": -70, "scale":1, "zIndex":1}
   ]
 }
 ```
