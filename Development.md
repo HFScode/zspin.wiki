@@ -19,7 +19,7 @@ $> gulp release -p [platform] # -d for debug, platform is [osx64, linux64, win64
 
 ### Linux
 ```bash
-curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs build-essential
 make install
 PLATFORM=linux64 make release
