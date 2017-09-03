@@ -1,4 +1,4 @@
-Hyperspin erlaubt verweise des gleichen Types, wie zum Beispielim "Hauptmenü" innerhalb seiner Datenbanken nicht.  Zspin korrigiert dieses Problem. Mit Zspin können Ihre Systeme jetzt auf merheren Ebenen organisiert werden. Der einzige Imperativ besteht darin, dass das Ausgangsmenü den Namen Main "Menu.xml" trägt.
+Hyperspin erlaubt verweise des gleichen Types, wie zum Beispiel im "Hauptmenü" innerhalb seiner Datenbanken nicht.  Zspin korrigiert dieses Problem. Mit Zspin können Ihre Systeme jetzt auf merheren Ebenen organisiert werden. Der einzige Imperativ besteht darin, dass das Ausgangsmenü den Namen Main "Menu.xml" trägt.
 
 **Beispiel:** 
 
