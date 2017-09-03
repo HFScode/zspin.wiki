@@ -40,4 +40,5 @@ Erlaubt das betrachten und Öffnen der verschiedenen Ordner von Zspin.
 
 ##Remise à zéro(Auf Default-Eisntellung zurück setzten)
 Der Titel sagt alles. ;)
+
 Die ZSpin-Konfigurationen werden in der Datei \Users[Nom User]\AppData\Local\zspin gespeichert
