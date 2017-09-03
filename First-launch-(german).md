@@ -1,6 +1,6 @@
-Wenn Ihnen bereits mit Hypersin bekannt ist dürfte Ihnen die Ordnerstruktur von Zspin sehr vertraut vor kommen. Zspin nutz nämlich hierbei die exakt gleichen Ordnerstrukturen wie Hyperspin. Untern Strich unterstützt Zspin sogar dass, was auch bereits under Hyperspin konfiguriert wurde (Thema, Datenbank,...) Spezielle Features sind jedoch noch zu implementieren.
+Wenn Ihnen bereits Hypersin bekannt ist, dürfte Ihnen die Ordnerstruktur von Zspin sehr vertraut vor kommen. Zspin nutz nämlich die exakt gleichen Ordnerstrukturen wie Hyperspin. Untern Strich ist Zspin sogar zu dem Kompatibel, was bereits under Hyperspin konfiguriert wurde (Thema, Datenbank,...) Einige spezielle Features sind jedoch noch nicht implementiert.
 
-Sie können Ihren Zspin dort platzieren, wo Sie möchten. Um richtig arbeiten zu können, muss Zspin einfach auf ein Datenverzeichnis zeigen, das wie folgt aufgebaut ist:
+Sie können Zspin überall auf einen Datenträger platzieren. Um richtig arbeiten zu können, muss Zspin einfach auf ein Datenverzeichnis zeigen, das wie folgt aufgebaut ist:
 
 ![Von Version 0.2.0:](https://camo.githubusercontent.com/758478a85c615281c2ab5249fd6db044a97c40b2/687474703a2f2f696d6731352e686f7374696e67706963732e6e65742f706963732f3733363037397a7370696e2e706e67)
 
