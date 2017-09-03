@@ -1,4 +1,4 @@
-Sie nutzen also OSX oder Linux und hast somit keinen Launcher?
+Sie nutzen also OSX oder Linux und haben somit keinen Launcher?
 Kein Problem. Verwenden Sie dieses Skript:
 ```bash
 #!/bin/bash
