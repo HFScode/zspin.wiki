@@ -28,5 +28,5 @@ Verwenden Sie für die zspin config die folgenden Werte:
 
 | Parameter       | value                                                |
 | --------------- | ---------------------------------------------------- |
-| Launcher binary | `/bin/bash` (you can type it directly in the field)  |
+| Launcher binary | `/bin/bash`                                          |
 | Launcher params | `/directory/containing/launcher.sh {system} {rom}`   |
