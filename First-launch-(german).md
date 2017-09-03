@@ -1,4 +1,4 @@
-Wenn Sie bereits mit Hypersin bekannt ist dürfte Ihnen die Ordnerstruktur von Zspin sehr vertraut vor kommen. Zspin nutz nämlich hierbei die exakt gleichen Ordnerstrukturen wie Hyperspin. Untern Strich unterstützt Zspin sogar dass, was auch bereits under Hyperspin konfiguriert wurde (Thema, Datenbank,...) Spezielle Features sind jedoch noch zu implementieren.
+Wenn Ihnen bereits mit Hypersin bekannt ist dürfte Ihnen die Ordnerstruktur von Zspin sehr vertraut vor kommen. Zspin nutz nämlich hierbei die exakt gleichen Ordnerstrukturen wie Hyperspin. Untern Strich unterstützt Zspin sogar dass, was auch bereits under Hyperspin konfiguriert wurde (Thema, Datenbank,...) Spezielle Features sind jedoch noch zu implementieren.
 
 Sie können Ihren Zspin dort platzieren, wo Sie möchten. Um richtig arbeiten zu können, muss Zspin einfach auf ein Datenverzeichnis zeigen, das wie folgt aufgebaut ist:
 
