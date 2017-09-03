@@ -20,7 +20,7 @@ else
   echo "system not supported ($1) (game: $2)";
 fi
 ```
-Konfigurieren Sie das script nach Ihren Bedürfnissen und speichern Sie esals `launcher. sh` ab.    
+Konfigurieren Sie das script nach Ihren Bedürfnissen und speichern Sie es als `launcher.sh` ab.    
 Vergessen Sie nicht die Berechtigungen an der Datei mit `chmod +x Launcher. sh` richtig zu setzen.
 
 Verwenden Sie für die zspin config die folgenden Werte:
